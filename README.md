@@ -1,5 +1,5 @@
-<h1 align="left">Hi, I'm Taimour Shmait</h1>
-<h3 align="left">Web Developer passionate about building clean web applications</h3>
+<h1 align="left">Hi, I'm Taimour</h1>
+<h3 align="left">I build stuff</h3>
 
 <hr>
 
