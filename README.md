@@ -3,7 +3,7 @@
 
 <hr>
 
-<h3 align="left">🛠️ Frontend Technologies</h3>
+<h3 align="left">Frontend Technologies</h3>
 <p align="left">
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/>
@@ -23,7 +23,7 @@
   </a>
 </p>
 
-<h3 align="left">🎨 Styling & Frameworks</h3>
+<h3 align="left">Styling & Frameworks</h3>
 <p align="left">
   <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="Bootstrap" width="40" height="40"/>
@@ -36,7 +36,7 @@
   </a>
 </p>
 
-<h3 align="left">⚙️ Backend & Database</h3>
+<h3 align="left">Backend & Database</h3>
 <p align="left">
   <a href="https://nodejs.org/" target="_blank" rel="noreferrer">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
@@ -60,7 +60,7 @@
 
 </p>
 
-<h3 align="left">🔧 Other Languages & Tools</h3>
+<h3 align="left">Other Languages & Tools</h3>
 <p align="left">
     <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
